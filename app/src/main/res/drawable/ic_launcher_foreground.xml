@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- Синий круг -->
+  <path
+      android:fillColor="#4F8EF7"
+      android:pathData="M54,18 C37.431,18 24,31.431 24,48 C24,64.569 37.431,78 54,78 C70.569,78 84,64.569 84,48 C84,31.431 70.569,18 54,18z"/>
+  <!-- Белая буква G (нарисована path-ами, без text) -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M64,46 L54,46 L54,54 L58,54
+                        L58,58 C56.8,58.6 55.4,59 54,59
+                        C49.029,59 45,54.971 45,50
+                        C45,45.029 49.029,41 54,41
+                        C56.4,41 58.6,41.95 60.2,43.5
+                        L65.8,37.9
+                        C62.8,35.1 58.6,33.5 54,33.5
+                        C44.887,33.5 37.5,40.887 37.5,50
+                        C37.5,59.113 44.887,66.5 54,66.5
+                        C58.6,66.5 62.8,64.9 65.8,62.1
+                        C68.8,59.3 70.5,55.3 70.5,51
+                        L70.5,46 L64,46z"/>
+</vector>
